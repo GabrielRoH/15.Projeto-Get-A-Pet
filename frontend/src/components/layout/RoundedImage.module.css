@@ -1,0 +1,10 @@
+.rounded_image {
+    width: 250px;
+    height: 250px;
+    border-radius: 100%;
+}
+
+.rounded_image.px75 {
+    width: 75px;
+    height: 75px;
+}
